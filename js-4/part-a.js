@@ -32,3 +32,21 @@ const upgraded = withTitle(hangman, "איש תלוי משודרג")
 console.log(upgraded.describe())
 console.log(hangman.describe())
 console.log(upgraded == hangman)//false
+
+//א3
+function printDetails(obj){
+
+    const k = Object.keys(obj);
+    const v= Object.values(obj);
+    let count = 0 
+    for (let i = 0; i < k.length; i++) {
+     if (  typeof v[i]!== 'function')
+       { console.log(`${k[i]} : ${v[i]}`)
+        count +=1}
+    }
+
+    return count
+}
+
+console.log(printDetails(hangman))
+console.log(`יש `,printDetails(hangman), ` שדות של נתונים`)
