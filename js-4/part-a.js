@@ -50,3 +50,34 @@ function printDetails(obj){
 
 console.log(printDetails(hangman))
 console.log(`יש `,printDetails(hangman), ` שדות של נתונים`)
+
+//א4
+const games = [
+   { title: " משחק ניחושים" ,lesson: 1, minutes: 35},
+    {title: " משחק ניחושים משודרג" ,lesson: 1, minutes: 25},
+    {title: " איש תלוי " ,lesson: 3 ,minutes: 40},
+   { title: "איש תלוי משודרג" ,lesson: 3 ,minutes: 30}
+];
+
+
+let count = 0;
+let count1=0
+let max = games[0];
+const LONG_MINUTES = 35;
+
+for(const game of games){
+
+    if(game.minutes>= LONG_MINUTES)
+        count1++;
+
+    if(max.minutes < game.minutes)
+        max= game;
+
+    count+= game.minutes;
+
+}
+
+console.log(count);
+console.log(max.title);
+console.log(count1);
+
